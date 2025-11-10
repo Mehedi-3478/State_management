@@ -77,6 +77,3 @@ class _LogInState extends State<LogIn> {
     );
   }
 }
-
-//style: ElevatedButton.styleFrom(backgroundColor: Color(0xff84C000),),
-//onPressed: (){}, child: Text("Log In"),
