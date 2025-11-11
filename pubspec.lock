@@ -9,6 +9,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "4.0.7"
+<<<<<<< HEAD
   args:
     dependency: transitive
     description:
@@ -17,6 +18,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.7.0"
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
   async:
     dependency: transitive
     description:
@@ -102,6 +105,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "5.0.0"
+<<<<<<< HEAD
   flutter_svg:
     dependency: "direct main"
     description:
@@ -110,6 +114,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "2.2.2"
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
   flutter_test:
     dependency: "direct dev"
     description: flutter
@@ -211,6 +217,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.9.1"
+<<<<<<< HEAD
   path_parsing:
     dependency: transitive
     description:
@@ -235,6 +242,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "5.0.2"
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
   posix:
     dependency: transitive
     description:
@@ -312,6 +321,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.4.0"
+<<<<<<< HEAD
   universal_platform:
     dependency: transitive
     description:
@@ -344,6 +354,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.19"
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
   vector_math:
     dependency: transitive
     description:
@@ -368,6 +380,7 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.1.1"
+<<<<<<< HEAD
   xml:
     dependency: transitive
     description:
@@ -376,6 +389,8 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "6.6.1"
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
 sdks:
   dart: ">=3.9.2 <4.0.0"
   flutter: ">=3.35.0"

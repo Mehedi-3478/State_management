@@ -14,11 +14,17 @@ import 'package:statemanagment/utilities/text.dart';
         
       ),
       SizedBox(
+<<<<<<< HEAD
         width: double.infinity,
         child: Text(StaticText.onboard1heading1, style:TextStyle(fontSize: 20, fontWeight: FontWeight.bold),)),
       SizedBox(
         width:double.infinity,
         child:  Text(StaticText.onboard1heading2, style:TextStyle(fontSize: 12),))
+=======
+        width: MediaQuery.of( ).size.width*0.8,
+        child: Text(StaticText.onboard1heading1, style:TextStyle(fontSize: 20, fontWeight: FontWeight.bold),)),
+      SizedBox(child: Text(StaticText.onboard1heading2, style:TextStyle(fontSize: 12),))
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
     ],
   ),
 
@@ -33,12 +39,17 @@ import 'package:statemanagment/utilities/text.dart';
         ),
         
       ),
+<<<<<<< HEAD
       SizedBox(
         width: double.infinity,
         child: Text(StaticText.onboard2heading1, style:TextStyle(fontSize: 20, fontWeight: FontWeight.bold),)),
       SizedBox(
         width:double.infinity,
         child:  Text(StaticText.onboard2heading2, style:TextStyle(fontSize: 12),))
+=======
+      Text(StaticText.onboard2heading1, style:TextStyle(fontSize: 20, fontWeight: FontWeight.bold),),
+      Text(StaticText.onboard2heading2, style:TextStyle(fontSize: 12),)
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
     ],
   ),
 
@@ -54,17 +65,23 @@ Column(
         ),
         
       ),
+<<<<<<< HEAD
       SizedBox(
         width: double.infinity,
         child: Text(StaticText.onboard3heading1, style:TextStyle(fontSize: 20, fontWeight: FontWeight.bold),)),
       SizedBox(
         width:double.infinity,
         child:  Text(StaticText.onboard3heading2, style:TextStyle(fontSize: 12),))
+=======
+      Text(StaticText.onboard3heading1, style:TextStyle(fontSize: 20, fontWeight: FontWeight.bold),),
+      Text(StaticText.onboard3heading2, style:TextStyle(fontSize: 12),)
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
     ],
   ),
 
 
  ];
+<<<<<<< HEAD
  
  
 
@@ -79,3 +96,5 @@ Column(
     return Container();
   }
 }
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902

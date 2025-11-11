@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+<<<<<<< HEAD
 import 'package:statemanagment/login.dart';
 import 'package:statemanagment/verifyemail.dart';
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
 
 class Signup extends StatefulWidget {
   const Signup({super.key});
@@ -14,6 +17,7 @@ class _SignupState extends State<Signup> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+<<<<<<< HEAD
       appBar: AppBar(
         
       leading: IconButton(
@@ -23,6 +27,8 @@ class _SignupState extends State<Signup> {
         icon: Icon(Icons.arrow_back_ios),
       ),
       ),
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
 
       body: Padding(
         padding: const EdgeInsets.all(16.0),
@@ -105,6 +111,7 @@ class _SignupState extends State<Signup> {
             ),SizedBox(height: 15,),
             Row(
               children: [
+<<<<<<< HEAD
                 Text("If you have an account?", style: TextStyle(fontSize: 12, color: Color(0xff344054)),),
                 TextButton(onPressed: (){
                   
@@ -117,6 +124,10 @@ class _SignupState extends State<Signup> {
                        ),
                      );
                 }, child: Text("Login", style: TextStyle(color: Color(0xff84C000)),))
+=======
+                Text("Don’t have an account?", style: TextStyle(fontSize: 12, color: Color(0xff344054)),),
+                TextButton(onPressed: (){}, child: Text("Signup", style: TextStyle(color: Color(0xff84C000)),))
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
               ],
             ),
             SizedBox(height: 15,),
@@ -124,6 +135,7 @@ class _SignupState extends State<Signup> {
             height: 44,
               child: ElevatedButton(
                 style: ElevatedButton.styleFrom(backgroundColor: Color(0xff84C000), foregroundColor: Colors.white,shape: RoundedRectangleBorder(borderRadius: BorderRadiusGeometry.circular(12))),
+<<<<<<< HEAD
                 onPressed: (){
                   
                   Navigator.push(
@@ -135,6 +147,9 @@ class _SignupState extends State<Signup> {
             ),
           );
                 }, child: Text("Continue", style: TextStyle(fontSize: 12),),),
+=======
+                onPressed: (){}, child: Text("Log In", style: TextStyle(fontSize: 12),),),
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
             ),
 
           ],

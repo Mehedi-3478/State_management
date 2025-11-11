@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
+<<<<<<< HEAD
 import 'package:statemanagment/signup.dart';
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
 
 class LogIn extends StatefulWidget {
   const LogIn({super.key});
@@ -13,6 +16,7 @@ class _LogInState extends State<LogIn> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+<<<<<<< HEAD
       appBar: AppBar(
         
       leading: IconButton(
@@ -22,6 +26,8 @@ class _LogInState extends State<LogIn> {
         icon: Icon(Icons.arrow_back_ios),
       ),
       ),
+=======
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
 
       body: Padding(
         padding: const EdgeInsets.all(16.0),
@@ -70,6 +76,7 @@ class _LogInState extends State<LogIn> {
             Row(
               children: [
                 Text("Don’t have an account?", style: TextStyle(fontSize: 12, color: Color(0xff344054)),),
+<<<<<<< HEAD
                 TextButton(onPressed: (){
                   Navigator.push(
             context,
@@ -80,6 +87,9 @@ class _LogInState extends State<LogIn> {
             ),
           );
                 }, child: Text("Signup", style: TextStyle(color: Color(0xff84C000)),))
+=======
+                TextButton(onPressed: (){}, child: Text("Signup", style: TextStyle(color: Color(0xff84C000)),))
+>>>>>>> 9829e4f4bf6d8ba1264031d7485c52c62b7da902
               ],
             ),
             SizedBox(height: 15,),
